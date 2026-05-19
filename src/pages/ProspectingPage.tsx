@@ -15,6 +15,7 @@ export default function ProspectingPage() {
     drawerProspect,
     isResearching,
     runSearch,
+    loadAll,
     openDrawer,
     closeDrawer,
     fetchFullProfile,
@@ -28,6 +29,7 @@ export default function ProspectingPage() {
     <div className={styles.page}>
       <Header
         onSearch={runSearch}
+        onLoadAll={loadAll}
         isLoading={searchState.isLoading}
         query={searchState.query}
       />
@@ -62,6 +64,7 @@ export default function ProspectingPage() {
             prospects={filteredProspects}
             searchState={searchState}
             onOpenDrawer={openDrawer}
+            onLoadAll={loadAll}
           />
         </main>
       </div>
